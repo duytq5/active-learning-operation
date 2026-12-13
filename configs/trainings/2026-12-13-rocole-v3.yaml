@@ -1,0 +1,18 @@
+# The third rocole model: trains on version 3, version 2 plus the 10 labels
+# of the fifth round (2026-12-13-rocole-fifth). Same recipe and settings as
+# version 2, so the only change is the new labels. Merge this file only after
+# that round merges its labels: version 3 does not exist before then.
+dataset: rocole                 # the dataset to train on
+version: 3                      # the dataset version; null = the latest
+train:
+  recipe: timm_classifier       # `al recipes` lists the recipes
+  params:
+    arch: fastvit_t8            # the timm model
+    pretrained: true            # start from ImageNet weights
+    input_size: 256             # images are resized to 256 x 256
+    epochs: 20                  # passes over the training images
+    batch_size: 64
+    lr: 0.0003                  # learning rate (AdamW)
+    weight_decay: 0.05
+    seed: 42                    # the random seed, for a repeatable training
+  base_model: null              # null = train from ImageNet, not from an earlier model
