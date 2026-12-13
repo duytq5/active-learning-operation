@@ -1,5 +1,5 @@
 # The third rocole model: trains on version 3, version 2 plus the 10 labels
-# of the fourth round (2026-11-12-rocole-fourth). Same recipe and settings as
+# of the fifth round (2026-12-13-rocole-fifth). Same recipe and settings as
 # version 2, so the only change is the new labels. Merge this file only after
 # that round merges its labels: version 3 does not exist before then.
 dataset: rocole                 # the dataset to train on
