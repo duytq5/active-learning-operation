@@ -1,0 +1,17 @@
+# First DeiT-Tiny model on the platform. The thesis chose DeiT-Tiny (Bảng 3.1),
+# so the demo now trains, scores and ships it instead of FastViT-T8. Same
+# training settings as the FastViT runs, except the model and the 224 input.
+dataset: rocole                 # the dataset to train on
+version: null                   # the dataset version; null = the latest
+train:
+  recipe: timm_classifier       # `al recipes` lists the recipes
+  params:
+    arch: deit_tiny_patch16_224 # the timm model (registered as rocole-deit)
+    pretrained: true            # start from ImageNet weights
+    input_size: 224             # DeiT-Tiny takes 224 x 224 images only
+    epochs: 20                  # passes over the training images
+    batch_size: 64
+    lr: 0.0003                  # learning rate (AdamW)
+    weight_decay: 0.05
+    seed: 42                    # the random seed, for a repeatable training
+  base_model: null              # null = train from ImageNet, not from an earlier model
