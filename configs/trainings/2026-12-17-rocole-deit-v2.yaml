@@ -1,7 +1,6 @@
-# Second DeiT-Tiny model for RoCoLe, after the H×CE demo round
-# (configs/rounds/2026-12-17-rocole-deit-hxce.yaml). The round's 10 labels made
-# a new dataset version; this trains on it with the same settings as
-# rocole-deit version 1, so the two versions differ only in the new labels.
+# Second DeiT-Tiny model: it trains on the dataset version that the H×CE
+# round 64045dd3 created (10 new labels), for mục 3.3.3 of the thesis.
+# Same settings as rocole-deit version 1.
 dataset: rocole                 # the dataset to train on
 version: null                   # the dataset version; null = the latest
 train:
@@ -15,4 +14,4 @@ train:
     lr: 0.0003                  # learning rate (AdamW)
     weight_decay: 0.05
     seed: 42                    # the random seed, for a repeatable training
-  base_model: null              # null = train from ImageNet, same as version 1
+  base_model: null              # null = train from ImageNet, not from an earlier model
