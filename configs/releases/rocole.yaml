@@ -1,5 +1,5 @@
-# The model the app downloads for rocole. MLflow version 3: training 340ea3ff
-# on dataset version 2 (version 1 plus the 10 labels of entropy labeling job
-# 537b6d15). Version 2 (training daa451e1, dataset version 1) was the first.
-model: rocole-fastvit
-version: 3
+# The model the app downloads for rocole. rocole-deit version 1: DeiT-Tiny,
+# training ca9cb704 on dataset version 2 (test macro-F1 0.547). It replaces
+# rocole-fastvit version 3, so the app runs the model the thesis chose.
+model: rocole-deit
+version: 1
