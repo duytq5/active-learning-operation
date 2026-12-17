@@ -1,5 +1,6 @@
-# The model the app downloads for rocole. rocole-deit version 2: DeiT-Tiny,
-# training 2dbd368c on the dataset version made by the H×CE demo round
-# (test macro-F1 0.613). It replaces rocole-deit version 1 (0.547).
+# The model the app downloads for rocole. rocole-deit version 3: DeiT-Tiny,
+# training 54007748 on the dataset version made by the H×CE demo round
+# (test macro-F1 0.613, same data and settings as version 2). It replaces
+# rocole-deit version 2, so the app offers an update for the thesis demo.
 model: rocole-deit
-version: 2
+version: 3
