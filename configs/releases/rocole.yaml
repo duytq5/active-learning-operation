@@ -1,5 +1,5 @@
-# The model the app downloads for rocole. rocole-deit version 1: DeiT-Tiny,
-# training ca9cb704 on dataset version 2 (test macro-F1 0.547). It replaces
-# rocole-fastvit version 3, so the app runs the model the thesis chose.
+# The model the app downloads for rocole. rocole-deit version 2: DeiT-Tiny,
+# training 2dbd368c on the dataset version made by the H×CE demo round
+# (test macro-F1 0.613). It replaces rocole-deit version 1 (0.547).
 model: rocole-deit
-version: 1
+version: 2
