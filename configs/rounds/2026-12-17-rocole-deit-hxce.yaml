@@ -1,0 +1,11 @@
+# Demo round for the thesis (mục 3.3.2), now with the chosen model and the
+# proposed strategy: DeiT-Tiny rocole-deit version 1 scores the pool, and H×CE
+# picks the 10 images that are uncertain and likely in a rare class.
+dataset: rocole                  # the dataset to label
+base_version: null               # the dataset version; null = the latest
+model: models:/rocole-deit/1     # the model that scores the pool: released version 1
+selection:
+  strategy: h_times_ce           # random | least_confidence | margin | entropy | class_balanced | h_times_ce
+  params: {}                     # H×CE takes no parameters
+  k: 10                          # the number of images sent to Label Studio
+  seed: 42                       # the random seed, for a repeatable round
