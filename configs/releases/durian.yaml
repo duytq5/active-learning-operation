@@ -1,0 +1,5 @@
+# The model the app downloads for durian. durian-deit version 1: DeiT-Tiny from
+# the thesis model survey (repeat 0, fold 1; macro-F1 0.980 on validation and
+# 0.953 on test with the survey's split). The platform did not train it.
+model: durian-deit
+version: 1

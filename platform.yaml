@@ -2,4 +2,4 @@
 # its `al` validates configs and builds the state machine inputs, and rounds
 # run in its worker image. Moving to newer platform code is a PR changing
 # this line, so every round and release can be traced to the code it ran.
-commit: edd9408270f3fbb43fc7611b551064492b642b96
+commit: 28203e64a968c56aff96cd6119ea60ff496d87d7
